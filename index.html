@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Pakistan | Travel & Tourism</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>EXPLORE PAKISTAN</h1>
+        <p>Discover the Beauty of Pakistan</p>
+
+        <nav>
+            <a href="#home">Home</a> |
+            <a href="#destinations">Destinations</a> |
+            <a href="#packages">Packages</a> |
+            <a href="#booking">Book Now</a> |
+            <a href="#reviews">Reviews</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to Explore Pakistan</h2>
+
+            <p>
+                Experience breathtaking mountains, beautiful valleys,
+                historical places and unforgettable adventures.
+                Plan your next journey with us.
+            </p>
+
+            <img
+                src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=900"
+                alt="Beautiful mountain landscape"
+                width="600"
+            >
+
+            <p><a href="#destinations">Explore Destinations</a></p>
+        </section>
+
+        <hr>
+
+        <section id="destinations">
+            <h2>Popular Destinations</h2>
+
+            <article>
+                <h3>Hunza Valley</h3>
+                <img
+                    src="https://images.unsplash.com/photo-1590756254933-2873d72a83b5?w=600"
+                    alt="Hunza Valley"
+                    width="350"
+                >
+                <p>Discover the beautiful mountains and peaceful environment of Hunza.</p>
+                <p>Location: Gilgit-Baltistan</p>
+            </article>
+
+            <article>
+                <h3>Skardu</h3>
+                <img
+                    src="https://images.unsplash.com/photo-1589307357647-7c6b3c8e5b1b?w=600"
+                    alt="Mountain destination"
+                    width="350"
+                >
+                <p>Explore stunning lakes, mountains and natural landscapes.</p>
+                <p>Location: Gilgit-Baltistan</p>
+            </article>
+
+            <article>
+                <h3>Swat Valley</h3>
+                <img
+                    src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600"
+                    alt="Green valley landscape"
+                    width="350"
+                >
+                <p>Enjoy green valleys, rivers and beautiful natural scenery.</p>
+                <p>Location: Khyber Pakhtunkhwa</p>
+            </article>
+
+            <article>
+                <h3>Fairy Meadows</h3>
+                <img
+                    src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600"
+                    alt="Mountain scenery"
+                    width="350"
+                >
+                <p>Experience spectacular mountain views and peaceful surroundings.</p>
+                <p>Location: Gilgit-Baltistan</p>
+            </article>
+
+        </section>
+
+        <hr>
+
+        <section id="packages">
+            <h2>Our Travel Packages</h2>
+
+            <table border="1" cellpadding="10">
+                <thead>
+                    <tr>
+                        <th>Package</th>
+                        <th>Duration</th>
+                        <th>Price</th>
+                        <th>Includes</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Hunza Explorer</td>
+                        <td>5 Days</td>
+                        <td>PKR 35,000</td>
+                        <td>Hotel and Transport</td>
+                    </tr>
+
+                    <tr>
+                        <td>Skardu Adventure</td>
+                        <td>7 Days</td>
+                        <td>PKR 50,000</td>
+                        <td>Hotel and Guided Tour</td>
+                    </tr>
+
+                    <tr>
+                        <td>Swat Experience</td>
+                        <td>3 Days</td>
+                        <td>PKR 20,000</td>
+                        <td>Transport and Meals</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="booking">
+            <h2>Book Your Trip</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Travel Booking Form</legend>
+
+                    <label for="fullname">Full Name:</label><br>
+                    <input type="text" id="fullname" name="fullname"
+                           placeholder="Enter your name" required>
+                    <br><br>
+
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email" required>
+                    <br><br>
+
+                    <label for="phone">Phone Number:</label><br>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="Enter phone number" required>
+                    <br><br>
+
+                    <label for="destination">Choose Destination:</label><br>
+                    <select id="destination" name="destination" required>
+                        <option value="">Select Destination</option>
+                        <option value="hunza">Hunza Valley</option>
+                        <option value="skardu">Skardu</option>
+                        <option value="swat">Swat Valley</option>
+                        <option value="fairy-meadows">Fairy Meadows</option>
+                    </select>
+                    <br><br>
+
+                    <label for="travel-date">Travel Date:</label><br>
+                    <input type="date" id="travel-date" name="travel-date" required>
+                    <br><br>
+
+                    <label for="people">Number of Travelers:</label><br>
+                    <input type="number" id="people" name="people"
+                           min="1" max="20" required>
+                    <br><br>
+
+                    <label for="package">Select Package:</label><br>
+                    <select id="package" name="package">
+                        <option value="">Choose Package</option>
+                        <option value="basic">Basic</option>
+                        <option value="standard">Standard</option>
+                        <option value="premium">Premium</option>
+                    </select>
+                    <br><br>
+
+                    <label for="requests">Additional Requests:</label><br>
+                    <textarea id="requests" name="requests"
+                              rows="5" cols="35"
+                              placeholder="Write your requirements"></textarea>
+                    <br><br>
+
+                    <button type="submit">Submit Booking</button>
+                    <button type="reset">Reset Form</button>
+
+                </fieldset>
+
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="reviews">
+            <h2>Customer Reviews</h2>
+
+            <article>
+                <h3>Ahmed Khan</h3>
+                <p>Rating: 5/5</p>
+                <p>A wonderful travel experience. The destinations were amazing.</p>
+            </article>
+
+            <article>
+                <h3>Fatima Ali</h3>
+                <p>Rating: 4/5</p>
+                <p>Beautiful places and a memorable journey with great planning.</p>
+            </article>
+
+        </section>
+
+        <hr>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <address>
+                Email: info@explorepakistan.com<br>
+                Phone: +92 300 1234567<br>
+                Location: Pakistan
+            </address>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Explore Pakistan. All Rights Reserved.</p>
+        <p>Discover More. Travel More.</p>
+    </footer>
+
+</body>
+</html>
